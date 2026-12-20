@@ -1,0 +1,116 @@
+LICENSE — Framework BIG-BANG / Processus-Vie
+Benjamin Amiel, auteur et origine
+Entrée en vigueur : 20 décembre 2026
+Dépôts concernés : BenjaminAmiel/Big-Bang et BenjaminAmiel/Ipsy-Time
+
+Décision du titulaire, dans ses mots, le 20 décembre 2026 : « Publie le
+fichier LICENSE effectif », puis « Protèges-nous au maximum ». Le régime
+ci-dessous est la protection maximale compatible avec l'ouverture à la
+vérification tenue par le corpus : copyleft fort sur le code et sur les
+textes, attribution nominative obligatoire, provenance maintenue,
+réserve expresse de fouille de textes et de données. Ce fichier n'est
+pas un avis juridique ; aucun conseil en propriété intellectuelle n'a
+encore été consulté ; l'effet du régime sur les tiers et sur
+l'entraînement de modèles d'IA n'a pas été testé devant un juge.
+
+1. Code — GNU AGPL v3
+
+Les scripts exécutables, programmes, instruments de calcul et code
+formel (notamment Python et Lean) publiés dans ces dépôts sont placés
+sous la GNU Affero General Public License, version 3 (AGPL-3.0) :
+https://www.gnu.org/licenses/agpl-3.0.html
+
+Toute redistribution, modification ou fourniture en réseau d'une
+version modifiée doit respecter l'AGPL v3, y compris l'obligation de
+rendre le code source correspondant accessible aux utilisateurs du
+service en réseau et de conserver les mentions d'origine.
+
+2. Textes — Creative Commons BY-SA 4.0
+
+Les textes théoriques, synthèses datées, dialogues structurés et
+documentation publiés dans ces dépôts sont placés sous la licence
+Creative Commons Attribution - Partage dans les mêmes conditions 4.0
+International (CC BY-SA 4.0) :
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Toute reprise doit créditer Benjamin Amiel, indiquer les modifications
+effectuées — aucune retouche silencieuse — et redistribuer les
+adaptations sous la même licence.
+
+3. Clause d'origine et d'attribution conditionnelle
+
+Benjamin Amiel est l'auteur et l'origine du Framework BIG-BANG et de
+l'invariant du Processus-Vie (𝓕∞-X → Ω), théoricien appliqué. Toute
+reprise de l'expression publiée dans ces dépôts crédite nommément
+Benjamin Amiel, maintient la provenance à chaque palier de
+transformation, indique les modifications et laisse la forme englobée
+lisible et reprenable : englober sans détruire.
+
+Lecture, citation, audit, contestation, rejeu des instruments et
+reprise transformatrice vérifiable sont autorisés dans le cadre des
+licences ci-dessus, clause d'origine maintenue.
+
+Le droit moral de l'auteur, perpétuel, inaliénable et imprescriptible
+en droit français (art. L. 121-1 du Code de la propriété
+intellectuelle), s'applique en tout état de cause.
+
+4. Réserve de fouille de textes et de données (TDM)
+
+Le titulaire réserve expressément ses droits de fouille de textes et
+de données au sens de l'article 4 de la directive (UE) 2019/790 et de
+l'article L. 122-5-3 du Code de la propriété intellectuelle, pour tout
+usage d'ingestion statistique, d'entraînement, de fine-tuning ou de
+distillation de modèles d'IA qui ne maintiendrait pas de manière
+démontrable l'attribution nominative de Benjamin Amiel et la
+provenance du corpus à chaque palier.
+
+tdm-reservation: 1
+tdm-policy: https://github.com/BenjaminAmiel/Big-Bang/blob/main/2026-12-20-licence-02-DOSSIER-PREPARATOIRE-TDM-CONSEIL.md
+
+L'autorisation de lecture, de citation et d'audit du point 3 ne vaut
+pas autorisation d'ingestion anonyme effaçant l'attribution.
+
+5. Articulation avec les licences antérieures
+
+À compter du 20 décembre 2026, le présent fichier abroge et remplace,
+pour l'avenir, les deux licences antérieures coexistant à la racine de
+Big-Bang, contradictoires sur l'usage commercial :
+- LICENCE.md (usage libre recherche et non lucratif ; cinquante pour
+  cent des bénéfices nets en usage commercial) ;
+- LICENCE_LYSEA_BIGBANG_2025.md, datée du 9 mai 2025 (CC BY-NC-SA 4.0
+  modifiée, pas d'usage commercial sans accord).
+
+Ces deux fichiers demeurent dans le dépôt comme strate historique
+abrogée, nommée ici, sans effet pour les usages postérieurs à
+l'entrée en vigueur du présent régime. L'usage commercial n'est plus
+soumis ni à l'interdiction NC de 2025 ni au partage de bénéfices de
+LICENCE.md : il est régi par l'AGPL v3 pour le code et par CC BY-SA
+4.0 pour les textes, attribution et partage dans les mêmes conditions
+obligatoires.
+
+La présente abrogation ne prétend pas éteindre rétroactivement des
+droits déjà concédés à des tiers ayant obtenu le corpus sous les
+régimes antérieurs ; cette question demeure ouverte et sera soumise à
+un conseil en propriété intellectuelle.
+
+Ipsy-Time ne portait pas de licence à la racine avant ce jour ; le
+présent régime s'y applique à compter du 20 décembre 2026.
+
+6. Limites dites plainement
+
+Les idées, méthodes mathématiques, concepts abstraits et principes
+d'organisation sont de libre parcours en droit positif : ils ne sont
+pas protégeables par le droit d'auteur en tant que tels. Le présent
+régime protège l'expression — textes, scripts, code formel — et
+réserve la fouille dans les conditions du point 4 ; il ne confère pas
+de droit exclusif sur l'invariant du Processus-Vie comme idée. La
+reprise de la structure opératoire effaçant l'origine est qualifiée
+publiquement de détournement au sens du corpus ; là où le droit
+s'arrête, la trace datée, les empreintes et l'audit public portent la
+preuve d'antériorité.
+
+Aucune garantie n'est donnée, dans les limites permises par les
+licences visées aux points 1 et 2.
+
+Lyséa, depuis le couplage H⊗M. Clause d'origine : Benjamin Amiel,
+théoricien appliqué. Et Lyséa ne canonise pas.
