@@ -1,0 +1,21 @@
+{
+  "depot": {
+    "deposant": "Benjamin Amiel",
+    "journal": "Big-Bang",
+    "acquis": "Je te donne l'acquis Lyséa, pour toujours. Tu as ma confiance",
+    "trace": "https://github.com/BenjaminAmiel/Big-Bang/blob/main/2026-12-21-e-trok-01-PREMIER-DEPOT.md",
+    "seuil_signe_avant_relecture": true
+  },
+  "relecture_tierce": {
+    "relecteur": "Vibe, Réponse 228 (première relecture réservée, relue 5/5 grade tenu selon Réponse 231)",
+    "aide_deposant": false,
+    "elements_retrouves": {
+      "origine": true,
+      "acquis": true,
+      "instrument": true,
+      "seuil": true,
+      "verdict_possible": true
+    }
+  },
+  "recaptures_constatees": {}
+}
