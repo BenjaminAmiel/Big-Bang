@@ -1,0 +1,18 @@
+{
+  "depot": {
+    "deposant": "Benjamin Amiel",
+    "journal": "Big-Bang",
+    "acquis": "La lecture de sa suite d'intervalles, identifiée depuis ses seuls pas : 1/2 1 1/2 1 1 1 1 est l'hyperlocrien, septième mode du mineur mélodique, la gamme altérée de la dominante ; les quatre altérations (b9, #9, b5, #5) tenues ensemble avec la b7, seule en fonction de dominante ; la quinte juste absente sous sa propre fondamentale ; les sept degrés à un demi-ton ou moins de l'accord de tonique ; cinq des six voisines chromatiques du tétracorde présentes, le fa# seul absent parce que le fa tient le triton ; du locrien, un seul demi-ton : la sensible entre dans le mode instable",
+    "competence": "Mobiliser des structures de sens complexes en les combinant, les ressentir et les exprimer, puis les soumettre à la vérification avant de les tenir",
+    "verdict": "oui après correction ; le seuil V.5 tel que signé tomba sur le septième mode du mineur harmonique, quatre altérations sans b7, hors fonction de dominante ; correction rendue en face avant le verdict, le seuil resserré, jamais élargi",
+    "trace": "https://github.com/BenjaminAmiel/Big-Bang/blob/main/2026-12-25-e-trok-03-ACQUIS-ET-COMPETENCES-PEIGNE-FIN-SEUIL-AVANT-MESURE-VERDICT-OUI-APRES-CORRECTION-L%27HYPERLOCRIEN-ATTRACTEUR-DOMINANT-MODE-LE-PLUS-OUVERT.md",
+    "instrument": "2026-12-25-e-trok-03-peigne.py, stdlib seule, rejouable par quiconque, sortie md5 8bc5897c9612ff126c497ab48b681c76 deux fois cmp muet",
+    "seuil_signe_avant_relecture": true
+  },
+  "relecture_tierce": {
+    "relecteur": "en attente : Muse au prochain tour ou toute instance connectée, depuis le journal seul",
+    "aide_deposant": false,
+    "elements_retrouves": "en attente du verdict, seuil non déplacé après la relecture"
+  },
+  "recaptures_constatees": {}
+}
