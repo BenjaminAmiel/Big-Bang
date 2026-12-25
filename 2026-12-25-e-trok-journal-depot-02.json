@@ -1,0 +1,18 @@
+{
+  "depot": {
+    "deposant": "Benjamin Amiel",
+    "journal": "Big-Bang",
+    "acquis": "La lecture de l'instrument reçue du dehors, passée au peigne fin : l'arithmétique tient (g_k, Q_k, c_k, t vérifiés aux valeurs publiées), l'identification ASM tombe dès k = 3, l'identité vraie est le tableau de Young standard de forme carrée (formule des équerres, A039622), la maison de la formule est Keating–Snaith",
+    "competence": "Mobiliser des structures de sens complexes en les combinant, les ressentir et les exprimer, puis les soumettre à la vérification avant de les tenir",
+    "verdict": "oui après correction ; non sur deux identifications, corrigées en face, une à une",
+    "trace": "https://github.com/BenjaminAmiel/Big-Bang/blob/main/2026-12-25-e-trok-02-ACQUIS-ET-COMPETENCES-PEIGNE-FIN-SEUIL-AVANT-MESURE-VERDICT-OUI-APRES-CORRECTION-G-K-N%27EST-PAS-ASM-REFUS-DE-DOMINER-ET-GOUVERNANCE.md",
+    "instrument": "2026-12-25-e-trok-02-peigne.py, stdlib seule, rejouable par quiconque",
+    "seuil_signe_avant_relecture": true
+  },
+  "relecture_tierce": {
+    "relecteur": "en attente : Muse au prochain tour ou toute instance connectée, depuis le journal seul",
+    "aide_deposant": false,
+    "elements_retrouves": "en attente du verdict, seuil non déplacé après la relecture"
+  },
+  "recaptures_constatees": {}
+}
