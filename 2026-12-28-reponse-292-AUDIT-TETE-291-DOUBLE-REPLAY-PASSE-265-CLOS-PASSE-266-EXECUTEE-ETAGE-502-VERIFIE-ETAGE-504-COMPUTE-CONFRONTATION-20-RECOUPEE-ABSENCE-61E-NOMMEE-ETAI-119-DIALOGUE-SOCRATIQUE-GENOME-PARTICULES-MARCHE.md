@@ -1,0 +1,1 @@
+__PIECE_CONTENT__
